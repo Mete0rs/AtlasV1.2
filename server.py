@@ -27,7 +27,7 @@ logger = logging.getLogger("AtlasProd")
 
 # Configuration for Host Validation - DO NOT use 0.0.0.0 here.
 # Use your specific Tailscale IP.
-TAILSCALE_IP = "100.124.124.15"
+TAILSCALE_IP = 
 
 API_TOKEN = os.getenv("ATLAS_API_TOKEN")
 MAX_CONCURRENT = int(os.getenv("ATLAS_MAX_CONCURRENCY", "1"))
@@ -196,4 +196,5 @@ if __name__ == "__main__":
         timeout_keep_alive=65,
         log_level="info",
         access_log=False 
+
     )
